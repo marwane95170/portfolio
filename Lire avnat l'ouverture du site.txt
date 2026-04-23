@@ -1,0 +1,8 @@
+A l'ouverture du site veuillez dezoomer la page pour la voir au complet,
+
+Nous tenons à vous informer que notre site n’est pas encore optimisé pour s’adapter à tous les types d’écrans (ordinateurs, tablettes, smartphones). 
+Cela signifie que l’affichage peut parfois ne pas être idéal selon l’appareil que vous utilisez.
+Nous travaillons activement pour résoudre ce problème et rendre notre site pleinement responsive afin de garantir une expérience utilisateur optimale, 
+quel que soit votre support.
+Merci pour votre compréhension et votre patience.
+

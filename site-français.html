@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site De MARWANE </title>
+    <link rel="stylesheet" href="styles-fr.css">
+</head>
+<body>
+    <!-- Barre de navigation -->
+    <header>
+        <div class="Barre-de-navigation">
+            <div class="logo">
+                <img src="image/Logo.jpg" alt="Logo">
+            </div>
+            <ul class="bouton-Barre-de-navigation">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#a-propos">À propos</a></li>
+                <li><a href="#mes-competences">Compétences</a></li>
+                <li><a href="#mes-projets">Projets</a></li>
+                <li><a href="#me-contacter">Contact</a></li>
+                <li>
+                    <a href="site-anglais.html"><button></button></a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+
+    <!-- Page d'accueil -->
+    <section id="accueil" class="page">
+        <h1 class="Mechid-Yanis">Marwane Merzaq</h1>
+        <p>ÉLÈVE BUT RÉSEAUX ET TÉLÉCOMMUNICATIONS</p>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="a-propos" class="page">
+        <h1 class="titre-a-propos">À propos</h1>
+        <div class="images-block-texte">
+            <div class="image-texte-groupe">
+                <img class="photo-gauche" src="image/photo_presentation_sans_fond.png" alt="Photo de présentation">
+                <span class="image-texte">Bonjour, je m'appelle Marwane Merzaq. J'ai 19 ans et je travaille et étudie en cybersecurite .</span>
+            </div>
+            <div class="image-texte-groupe">
+                <img class="photo-centre" src="image/photo_formation_sans_fond.png" alt="Photo de formation">
+                <span class="image-texte">BUT Réseaux et Télécommunications parcours cyber </span>
+            </div>
+            <div class="image-texte-groupe">
+                <img class="photo-droit" src="image/photo_CV_sans_fond.png" alt="Photo de CV">
+                <span class="image-texte">Vous pouvez accéder à mon CV en cliquant <a href="CV.pdf" download="CV.pdf" class="lien-téléchargement">ici</a>.</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Section Compétences -->
+    <section id="mes-competences" class="page">
+        <h1>Mes compétences</h1>
+        <div class="competences-administrer-connecter-programmer">
+            <div class="competence-titre">ADMINISTRER</div>
+            <div class="competence-titre">CONNECTER</div>
+            <div class="competence-titre">PROGRAMMER</div>
+        </div>
+
+
+        <div class="competence-bouton">
+            <!-- Carré autour des boutons Python et Arduino avec texte -->
+            <div class="python-arduino-carré">
+                <span>Langage de programmation</span>
+                <a href="#mes-projets" class="PYTHON"></a>
+                <a href="#mes-projets" class="ARDUINO"></a>
+            </div>
+
+
+            <!-- Carré autour des boutons HTML et CSS avec texte -->
+            <div class="html-css-carré">
+                <span>Développement Web</span>
+                <a href="#mes-projets" class="HTML"></a>
+                <a href="#mes-projets" class="CSS"></a>
+            </div>
+        </div>
+
+
+        <!-- Boutons sous CONNECTER -->
+
+        <div class="bouton-sous-connecter-vertical">
+            <a href="#mes-projets" class="bouton-sous-connecter">Gestion des circuits et instruments de mesure</a>
+            <a href="#mes-projets" class="bouton-sous-connecter">Paire cuivrée (torsadée)</a>
+        </div>
+
+
+        <!-- Bouton Linux -->
+        <div class="linux-bouton">
+            <a href="#mes-projets" class="bouton-sous-administrer">
+                <img src="image/linux.png" alt="Linux">
+            </a>
+        </div>
+    </section>
+
+
+
+<!-- Section Projets -->
+
+<section id="mes-projets" class="page">
+    <h1>Mes projets</h1>
+    <div class="projets-bouton">
+        <!-- Section des boutons 1, 2, 3 alignés à gauche -->
+        <div class="projets-boutons-gauche">
+            <label for="modal1" class="projet-bouton" id="projet1">Maquette site</label>
+            <label for="modal2" class="projet-bouton" id="projet2">Programme Python</label>
+            <label for="modal3" class="projet-bouton" id="projet3">Linux</label>
+        </div>
+
+
+        <!-- Texte au centre -->
+        <div class="projets-description">
+            <p>"Voici les projets que j'ai réalisés, reflétant mon savoir-faire et mon engagement."</p>
+        </div>
+
+
+        <!-- Section des boutons 4, 5, 6 alignés à droite -->
+        <div class="projets-boutons-droite">
+            <label for="modal4" class="projet-bouton" id="projet4">Cryptographie</label>
+            <label for="modal5" class="projet-bouton" id="projet5">cybersecurite</label>
+            <label for="modal6" class="projet-bouton" id="projet6">Securisation reseaux (outils)</label>
+        </div>
+    </div>
+
+
+    <!-- Modal 1 -->
+
+    <input type="checkbox" id="modal1" class="modal-reglage">
+    <div class="modal">
+        <label for="modal1" class="fond-modal"></label> <!-- Fond cliquable -->
+        <div class="modal-contenu">
+            <label for="modal1" class="fermeture">&times;</label>
+            <!-- Intégration du PDF -->
+            <object data="image/Présentation.pdf" width="100%" height="800px">
+                <p>Votre navigateur ne supporte pas les fichiers PDF. Vous pouvez <a href="image/Présentation.pdf">télécharger le PDF ici</a>.</p>
+            </object>
+        </div>
+    </div>
+
+
+    <!-- Modal 2 -->
+
+    <input type="checkbox" id="modal2" class="modal-reglage">
+    <div class="modal">
+        <label for="modal2" class="fond-modal"></label>
+        <div class="modal-contenu">
+            <label for="modal2" class="fermeture">&times;</label>
+            <!-- Intégration du PDF -->
+            <object data="image/projet2.pdf" width="100%" height="800px">
+                <p>Votre navigateur ne supporte pas les fichiers PDF. Vous pouvez <a href="image/projet2.pdf">télécharger le PDF ici</a>.</p>
+            </object>
+        </div>
+    </div>
+
+
+    <!-- Modal 3 -->
+
+    <input type="checkbox" id="modal3" class="modal-reglage">
+    <div class="modal">
+        <label for="modal3" class="fond-modal"></label>
+        <div class="modal-contenu">
+            <label for="modal3" class="fermeture">&times;</label>
+            <!-- Intégration du PDF -->
+            <object data="image/projet3.pdf" width="100%" height="800px">
+                <p>Votre navigateur ne supporte pas les fichiers PDF. Vous pouvez <a href="image/projet3.pdf">télécharger le PDF ici</a>.</p>
+            </object>
+        </div>
+    </div>
+
+
+    <!-- Modal 4 -->
+    <input type="checkbox" id="modal4" class="modal-reglage">
+    <div class="modal">
+        <label for="modal4" class="fond-modal"></label>
+        <div class="modal-contenu">
+            <label for="modal4" class="fermeture">&times;</label>
+            <!-- Intégration du PDF -->
+            <object data="image/Projet4.pdf" width="100%" height="800px">
+                <p>Votre navigateur ne supporte pas les fichiers PDF. Vous pouvez <a href="image/Projet4.pdf">télécharger le PDF ici</a>.</p>
+            </object>
+        </div>
+    </div>
+
+    <!-- Modal 5 -->
+    <input type="checkbox" id="modal5" class="modal-reglage">
+    <div class="modal">
+        <label for="modal5" class="fond-modal"></label>
+        <div class="modal-contenu">
+            <label for="modal5" class="fermeture">&times;</label>
+            <!-- Intégration du PDF -->
+            <object data="image/Projet5.pdf" width="100%" height="800px">
+                <p>Votre navigateur ne supporte pas les fichiers PDF. Vous pouvez <a href="image/Projet5.pdf">télécharger le PDF ici</a>.</p>
+            </object>
+        </div>
+    </div>
+
+        <!-- Modal 6 -->
+        <input type="checkbox" id="modal6" class="modal-reglage">
+        <div class="modal">
+            <label for="modal6" class="fond-modal"></label>
+            <div class="modal-contenu">
+                <label for="modal6" class="fermeture">&times;</label>
+                <!-- Intégration du PDF -->
+                <object data="image/Projet6.pdf" width="100%" height="800px">
+                    <p>Votre navigateur ne supporte pas les fichiers PDF. Vous pouvez <a href="image/Projet6.pdf">télécharger le PDF ici</a>.</p>
+                </object>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+ <!-- Section Contact -->
+<section id="me-contacter" class="page2">
+    <h1 class="titre">Me Contacter</h1>
+    <p>Pour me contacter, vous pouvez utiliser ce formulaire de contact ou me rejoindre directement sur <a href="https://www.linkedin.com/in/marwane-merzaq-926444340/">LinkedIn</a>.</p>
+
+    <!-- Formulaire de contact -->
+    <form action="https://formspree.io/f/xzzbwevp" method="POST">
+        <div class="groupe">
+            <label for="email">Mail :</label>
+            <input type="email" id="email" name="email" required placeholder="Votre adresse email">
+        </div>
+
+        <div class="groupe">
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" required placeholder="Votre nom">
+        </div>
+
+        <div class="groupe">
+            <label for="prenom">Prénom :</label>
+            <input type="text" id="prenom" name="prenom" required placeholder="Votre prénom">
+        </div>
+
+        <div class="groupe">
+            <label for="message">Message :</label>
+            <textarea id="message" name="message" required placeholder="Votre message" rows="5"></textarea>
+        </div>
+
+        <button type="submit">Envoyer</button>
+    </form>
+</section>
+
+</body>
+</html>
